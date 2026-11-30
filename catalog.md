@@ -5,57 +5,57 @@ Scope: AI-agent-related skills, plugins, MCP servers, and agent-ready workflows,
 Notes: GitHub Search cannot guarantee complete coverage. `data/repos.seed.tsv` is the manually maintained source for scope and categories, and `scripts/update_catalog.py` fetches GitHub metadata to generate this page. Star counts are GitHub metadata, not a quality judgment. Review source code, license, dependencies, network behavior, and file permissions before using any repository with your data.
 
 <!-- CATALOG:START -->
-Metadata refreshed on 2026-11-23 (UTC): 155 repositories in 12 categories. Stars and last-push dates come from the GitHub REST API; `(archived)` marks archived repositories. All fields, including license, language, topics, interfaces, and hosts, are in `data/repos.curated.tsv` and `catalog.json`.
+Metadata refreshed on 2026-11-30 (UTC): 155 repositories in 12 categories. Stars and last-push dates come from the GitHub REST API; `(archived)` marks archived repositories. All fields, including license, language, topics, interfaces, and hosts, are in `data/repos.curated.tsv` and `catalog.json`.
 
 ### Recent changes
 
-Refresh of 2026-11-23 compared with 2026-11-16. Full history: [CHANGELOG.md](CHANGELOG.md).
+Refresh of 2026-11-30 compared with 2026-11-23. Full history: [CHANGELOG.md](CHANGELOG.md).
 
 - Added: none
-- Removed: none
+- Removed: `SNL-UCSB/paper-writing-skill`
 - Archived: `GPTomics/bioSkills`, `gyger/mcp-pyzotero`
 - Renamed: `fcakyon/phd-skills -> fcakyon/labrat`
-- Missing on GitHub: none
-- Top star gains: `Imbad0202/academic-research-skills` +1108 (57100 -> 58208), `K-Dense-AI/scientific-agent-skills` +787 (57399 -> 58186), `punkpeye/awesome-mcp-servers` +656 (97755 -> 98411), `wanshuiyin/Auto-claude-code-research-in-sleep` +361 (19288 -> 19649), `Imbad0202/academic-research-skills-codex` +335 (14625 -> 14960)
+- Missing on GitHub: `SNL-UCSB/paper-writing-skill`
+- Top star gains: `Imbad0202/academic-research-skills` +903 (58208 -> 59111), `K-Dense-AI/scientific-agent-skills` +852 (58186 -> 59038), `wanshuiyin/Auto-claude-code-research-in-sleep` +518 (19649 -> 20167), `Imbad0202/academic-research-skills-codex` +310 (14960 -> 15270), `openai/plugins` +294 (8170 -> 8464)
 
 ## General Research / AI4S Skill Suites
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | skill-suite | 58208 | 2026-11-23 | Academic research skills: research -> write -> review -> revise -> finalize |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | skill-suite | 58186 | 2026-11-23 | Agent Skills standard for scientific research, biology, chemistry, medicine, and drug discovery |
-| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | skill-suite | 19649 | 2026-11-19 | ARIS automated research loop, idea discovery, and experiment automation |
-| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | skill-suite | 14960 | 2026-11-06 | Codex-native academic research workflow |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | skill-suite | 14765 | 2026-10-11 | AI research and engineering skills for Claude, Codex, and Gemini |
-| [openai/plugins](https://github.com/openai/plugins) | plugin | 8170 | 2026-11-18 | OpenAI Codex plugins, including life-science-research |
-| [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) | skill-suite | 6211 | 2026-05-14 | Chinese-language research reading, writing, and scientific computing |
-| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | skill-suite | 5106 | 2026-11-23 | Empirical social science research with 23,000+ agent skills |
-| [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) | skill-suite | 3518 | 2026-11-10 | DeepMind science agent skills |
-| [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | skill | 2596 | 2026-08-23 | Structured deep research skill, Claude/OpenCode/Codex |
-| [luwill/research-skills](https://github.com/luwill/research-skills) | skill-suite | 892 | 2026-11-06 | Common research practices and workflows packaged as agent skills |
-| [chrisblattman/claudeblattman](https://github.com/chrisblattman/claudeblattman) | skill-suite | 490 | 2026-11-18 | Claude Code for academics: skills, agents, setup guides |
-| [fcakyon/phd-skills](https://github.com/fcakyon/labrat) | skill-suite | 488 | 2026-11-18 | PhD research: reproduction, experimental design, paper review, and result comparison |
-| [chtc66/academic-skills](https://github.com/chtc66/academic-skills) | skill-suite | 377 | 2026-04-05 | Paper reading, surveys, experiment summaries, rebuttals, and lab updates |
-| [ai4s-research/ai4s-skills](https://github.com/ai4s-research/ai4s-skills) | skill-suite | 274 | 2026-07-28 | AI for Science: topic exploration, literature survey, experiments, writing, and integrity audit |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | skill-suite | 59111 | 2026-11-30 | Academic research skills: research -> write -> review -> revise -> finalize |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | skill-suite | 59038 | 2026-11-30 | Agent Skills standard for scientific research, biology, chemistry, medicine, and drug discovery |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | skill-suite | 20167 | 2026-11-29 | ARIS automated research loop, idea discovery, and experiment automation |
+| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | skill-suite | 15270 | 2026-11-26 | Codex-native academic research workflow |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | skill-suite | 14924 | 2026-10-11 | AI research and engineering skills for Claude, Codex, and Gemini |
+| [openai/plugins](https://github.com/openai/plugins) | plugin | 8464 | 2026-11-18 | OpenAI Codex plugins, including life-science-research |
+| [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) | skill-suite | 6385 | 2026-05-14 | Chinese-language research reading, writing, and scientific computing |
+| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | skill-suite | 5331 | 2026-11-30 | Empirical social science research with 23,000+ agent skills |
+| [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) | skill-suite | 3559 | 2026-11-10 | DeepMind science agent skills |
+| [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) | skill | 2631 | 2026-08-23 | Structured deep research skill, Claude/OpenCode/Codex |
+| [luwill/research-skills](https://github.com/luwill/research-skills) | skill-suite | 894 | 2026-11-06 | Common research practices and workflows packaged as agent skills |
+| [chrisblattman/claudeblattman](https://github.com/chrisblattman/claudeblattman) | skill-suite | 498 | 2026-11-18 | Claude Code for academics: skills, agents, setup guides |
+| [fcakyon/phd-skills](https://github.com/fcakyon/labrat) | skill-suite | 493 | 2026-11-29 | PhD research: reproduction, experimental design, paper review, and result comparison |
+| [chtc66/academic-skills](https://github.com/chtc66/academic-skills) | skill-suite | 379 | 2026-04-05 | Paper reading, surveys, experiment summaries, rebuttals, and lab updates |
+| [ai4s-research/ai4s-skills](https://github.com/ai4s-research/ai4s-skills) | skill-suite | 277 | 2026-07-28 | AI for Science: topic exploration, literature survey, experiments, writing, and integrity audit |
 | [AlterLab-IEU/AlterLab-Academic-Skills](https://github.com/AlterLab-IEU/AlterLab-Academic-Skills) | skill-suite | 86 | 2026-11-11 | 239 evaluated academic skills, including bioinformatics and clinical research |
-| [s-choung/Research-Skills](https://github.com/s-choung/Research-Skills) | skill-suite | 36 | 2026-11-23 | Research writing, figures, document automation, and Korean academic materials |
+| [s-choung/Research-Skills](https://github.com/s-choung/Research-Skills) | skill-suite | 47 | 2026-11-23 | Research writing, figures, document automation, and Korean academic materials |
 | [JhonHander/academic-agent-toolkit](https://github.com/JhonHander/academic-agent-toolkit) | tool | 9 | 2026-06-09 | Installer for MCP tools and AI research skills |
 
 ## Paper Writing / Peer Review / Submission Skills
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | skill-suite | 8515 | 2026-06-23 | ML/CV/NLP paper writing for Codex, Claude, and Gemini |
-| [WUBING2023/PaperSpine](https://github.com/WUBING2023/PaperSpine) | skill | 6389 | 2026-11-20 | Central paper argumentation, strong-paper learning, manuscript rewriting, and LaTeX-safe audits |
+| [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | skill-suite | 8688 | 2026-06-23 | ML/CV/NLP paper writing for Codex, Claude, and Gemini |
+| [WUBING2023/PaperSpine](https://github.com/WUBING2023/PaperSpine) | skill | 6458 | 2026-11-30 | Central paper argumentation, strong-paper learning, manuscript rewriting, and LaTeX-safe audits |
 | [PaperDebugger/paperdebugger](https://github.com/PaperDebugger/paperdebugger) | plugin | 1556 | 2026-07-03 | Academic writing, peer review, and editing |
-| [fakerqwq/social-science-paper-writing-skill](https://github.com/fakerqwq/social-science-paper-writing-skill) | skill | 490 | 2026-06-02 | Social science paper writing, topic selection, literature reviews, and citation risk checks |
+| [fakerqwq/social-science-paper-writing-skill](https://github.com/fakerqwq/social-science-paper-writing-skill) | skill | 512 | 2026-06-02 | Social science paper writing, topic selection, literature reviews, and citation risk checks |
 | [SNL-UCSB/paper-writing-skill](https://github.com/SNL-UCSB/paper-writing-skill) | skill | 254 | 2026-11-13 | Brainstorm -> Draft -> Evaluate -> Write -> Compress paper writing |
-| [SyntaxSmith/nature-writing-skill](https://github.com/SyntaxSmith/nature-writing-skill) | skill | 197 | 2026-04-27 | Nature-family paper writing |
-| [cLin-c/paper-skill](https://github.com/cLin-c/paper-skill) | skill | 151 | 2026-11-09 | Paper writing, polishing, peer review, translation, and submission |
+| [SyntaxSmith/nature-writing-skill](https://github.com/SyntaxSmith/nature-writing-skill) | skill | 198 | 2026-04-27 | Nature-family paper writing |
+| [cLin-c/paper-skill](https://github.com/cLin-c/paper-skill) | skill | 153 | 2026-11-09 | Paper writing, polishing, peer review, translation, and submission |
 | [fuhaoda/stats-paper-writing-agent-skills](https://github.com/fuhaoda/stats-paper-writing-agent-skills) | skill | 32 | 2026-02-13 | Agent skills for statistics paper writing |
 | [Zhangyanbo/vibe-paper-writing](https://github.com/Zhangyanbo/vibe-paper-writing) | skill | 26 | 2026-02-28 | Convert notes, chats, and emails into LaTeX academic papers |
+| [AGISAFETYLAB/Paper-Writing-skill](https://github.com/AGISAFETYLAB/Paper-Writing-skill) | skill | 24 | 2026-06-26 | Planning, writing, polishing, figures, and citation checks for CS, medical, and finance papers |
 | [MetaQiu/Trivium](https://github.com/MetaQiu/Trivium) | skill | 24 | 2026-02-15 | Multi-agent collaborative paper writing for Claude, Codex, and Gemini |
-| [AGISAFETYLAB/Paper-Writing-skill](https://github.com/AGISAFETYLAB/Paper-Writing-skill) | skill | 23 | 2026-06-26 | Planning, writing, polishing, figures, and citation checks for CS, medical, and finance papers |
 | [dailycafi/biomed-paper-writing-skill](https://github.com/dailycafi/biomed-paper-writing-skill) | skill | 2 | 2026-03-16 | Biomedical and pharmaceutical paper writing with CONSORT, STROBE, PRISMA, and ARRIVE |
 | [Jason-0409-G/scriptorium](https://github.com/Jason-0409-G/scriptorium) | skill | 1 | 2026-06-25 | DOI-verified literature library, NCBI/UniProt/PDB/AlphaFold integration, writing, and review |
 
@@ -63,24 +63,24 @@ Refresh of 2026-11-23 compared with 2026-11-16. Full history: [CHANGELOG.md](CHA
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | mcp-server | 3297 | 2026-11-14 | arXiv search and paper analysis MCP |
-| [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) | mcp-server | 3150 | 2026-10-02 | Paper search and download for arXiv, PubMed, bioRxiv, and related sources |
-| [ShZhao27208/Aut_Sci_Write](https://github.com/ShZhao27208/Aut_Sci_Write) | skill-suite | 277 | 2026-08-13 | WoS, Elsevier, and Springer search/download, reviews, Zotero, PPT, and HTML |
+| [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | mcp-server | 3315 | 2026-11-14 | arXiv search and paper analysis MCP |
+| [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) | mcp-server | 3229 | 2026-10-02 | Paper search and download for arXiv, PubMed, bioRxiv, and related sources |
+| [ShZhao27208/Aut_Sci_Write](https://github.com/ShZhao27208/Aut_Sci_Write) | skill-suite | 295 | 2026-08-13 | WoS, Elsevier, and Springer search/download, reviews, Zotero, PPT, and HTML |
 | [Dianel555/paper-search-mcp-nodejs](https://github.com/Dianel555/paper-search-mcp-nodejs) | mcp-server | 192 | 2026-09-20 | Paper search and download for Web of Science, arXiv, and related sources |
-| [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) | mcp-server | 171 | 2026-11-12 | PubMed medical literature search MCP |
-| [cyanheads/pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) | mcp-server | 169 | 2026-11-21 | PubMed/Europe PMC/Unpaywall, MeSH, full text |
+| [andybrandt/mcp-simple-pubmed](https://github.com/andybrandt/mcp-simple-pubmed) | mcp-server | 172 | 2026-11-12 | PubMed medical literature search MCP |
+| [cyanheads/pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) | mcp-server | 172 | 2026-11-24 | PubMed/Europe PMC/Unpaywall, MeSH, full text |
 | [zongmin-yu/semantic-scholar-fastmcp-mcp-server](https://github.com/zongmin-yu/semantic-scholar-fastmcp-mcp-server) | mcp-server | 166 | 2026-03-20 | Semantic Scholar API FastMCP server |
-| [takashiishida/arxiv-latex-mcp](https://github.com/takashiishida/arxiv-latex-mcp) | mcp-server | 151 | 2026-11-22 | arXiv LaTeX source parsing |
+| [takashiishida/arxiv-latex-mcp](https://github.com/takashiishida/arxiv-latex-mcp) | mcp-server | 152 | 2026-11-22 | arXiv LaTeX source parsing |
 | [Darkroaster/pubmearch](https://github.com/Darkroaster/pubmearch) | mcp-server | 150 | 2025-05-07 | PubMed search and analysis MCP (Python) |
 | [JackKuo666/PubMed-MCP-Server](https://github.com/JackKuo666/PubMed-MCP-Server) | mcp-server | 132 | 2025-05-08 | PubMed article search, access, and analysis |
 | [grll/pubmedmcp](https://github.com/grll/pubmedmcp) | mcp-server | 123 | 2025-09-02 | PubMed data MCP (Python) |
-| [afrise/academic-search-mcp-server](https://github.com/afrise/academic-search-mcp-server) | mcp-server | 119 | 2025-02-12 | Semantic Scholar and Crossref search MCP |
+| [afrise/academic-search-mcp-server](https://github.com/afrise/academic-search-mcp-server) | mcp-server | 120 | 2025-02-12 | Semantic Scholar and Crossref search MCP |
 | [JackKuo666/semanticscholar-MCP-Server](https://github.com/JackKuo666/semanticscholar-MCP-Server) | mcp-server | 87 | 2025-03-25 | Semantic Scholar paper/author/citation/reference |
-| [benedict2310/Scientific-Papers-MCP](https://github.com/benedict2310/Scientific-Papers-MCP) | mcp-server | 63 | 2025-08-14 | arXiv + OpenAlex scientific papers |
-| [akapet00/semantic-scholar-mcp](https://github.com/akapet00/semantic-scholar-mcp) | mcp-server | 39 | 2026-05-07 | Semantic Scholar paper search and analysis |
+| [benedict2310/Scientific-Papers-MCP](https://github.com/benedict2310/Scientific-Papers-MCP) | mcp-server | 65 | 2025-08-14 | arXiv + OpenAlex scientific papers |
+| [akapet00/semantic-scholar-mcp](https://github.com/akapet00/semantic-scholar-mcp) | mcp-server | 40 | 2026-05-07 | Semantic Scholar paper search and analysis |
 | [lstudlo/ScholarMCP](https://github.com/lstudlo/ScholarMCP) | mcp-server | 35 | 2026-09-23 | Literature search, PDF ingestion, and reference management |
-| [TaewoooPark/scholar-megasearch](https://github.com/TaewoooPark/scholar-megasearch) | skill | 31 | 2026-08-14 | 20+ scholarly databases with multi-source search and PDF retrieval |
-| [u9401066/pubmed-search-mcp](https://github.com/u9401066/pubmed-search-mcp) | mcp-server | 29 | 2026-11-20 | PubMed/Europe PMC/CORE/OpenAlex, citation networks, PICO |
+| [TaewoooPark/scholar-megasearch](https://github.com/TaewoooPark/scholar-megasearch) | skill | 32 | 2026-08-14 | 20+ scholarly databases with multi-source search and PDF retrieval |
+| [u9401066/pubmed-search-mcp](https://github.com/u9401066/pubmed-search-mcp) | mcp-server | 30 | 2026-11-26 | PubMed/Europe PMC/CORE/OpenAlex, citation networks, PICO |
 | [JackKuo666/bioRxiv-MCP-Server](https://github.com/JackKuo666/bioRxiv-MCP-Server) | mcp-server | 27 | 2025-03-18 | bioRxiv preprint search, metadata, and download MCP (FastMCP) |
 | [masa-med-ai/pubmed-systematic-review](https://github.com/masa-med-ai/pubmed-systematic-review) | skill | 25 | 2026-05-20 | Lightweight systematic reviews integrated with a PubMed MCP |
 | [zongmin-yu/semantic-scholar-skills](https://github.com/zongmin-yu/semantic-scholar-skills) | skill | 22 | 2026-03-16 | Semantic Scholar first literature discovery skill with an MCP companion |
@@ -91,54 +91,54 @@ Refresh of 2026-11-23 compared with 2026-11-16. Full history: [CHANGELOG.md](CHA
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [MuiseDestiny/zotero-gpt](https://github.com/MuiseDestiny/zotero-gpt) | plugin | 7541 | 2026-11-17 | Zotero GPT plugin: chat with papers and your library through OpenAI-compatible APIs |
-| [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) | mcp-server | 6035 | 2026-11-19 | Connect Zotero libraries to Claude and AI assistants |
-| [yilewang/llm-for-zotero](https://github.com/yilewang/llm-for-zotero) | agent-app | 3608 | 2026-11-19 | Research agent system based on a Zotero library |
-| [papersgpt/papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) | plugin | 2714 | 2026-11-23 | Zotero AI/MCP plugin with multi-model paper Q&A |
+| [MuiseDestiny/zotero-gpt](https://github.com/MuiseDestiny/zotero-gpt) | plugin | 7545 | 2026-11-17 | Zotero GPT plugin: chat with papers and your library through OpenAI-compatible APIs |
+| [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) | mcp-server | 6130 | 2026-11-24 | Connect Zotero libraries to Claude and AI assistants |
+| [yilewang/llm-for-zotero](https://github.com/yilewang/llm-for-zotero) | agent-app | 3669 | 2026-11-30 | Research agent system based on a Zotero library |
+| [papersgpt/papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) | plugin | 2723 | 2026-11-28 | Zotero AI/MCP plugin with multi-model paper Q&A |
 | [lifan0127/ai-research-assistant](https://github.com/lifan0127/ai-research-assistant) | plugin | 1727 | 2025-04-01 | Aria: LLM-powered research assistant plugin for Zotero (OpenAI models) |
-| [cookjohn/zotero-mcp](https://github.com/cookjohn/zotero-mcp) | plugin | 1291 | 2026-11-12 | Deep integration between Zotero and AI assistants |
-| [cookjohn/cnki-skills](https://github.com/cookjohn/cnki-skills) | skill-suite | 1098 | 2026-03-13 | CNKI search, PDFs, and Zotero export |
-| [cookjohn/gs-skills](https://github.com/cookjohn/gs-skills) | skill-suite | 552 | 2026-03-13 | Google Scholar search, citation tracking, and Zotero export |
-| [introfini/ZotSeek](https://github.com/introfini/ZotSeek) | plugin | 243 | 2026-11-15 | Zotero semantic search with local privacy and built-in MCP |
-| [kaliaboi/mcp-zotero](https://github.com/kaliaboi/mcp-zotero) | mcp-server | 163 | 2025-02-04 | Connect Claude Desktop to Zotero Cloud |
-| [kujenga/zotero-mcp](https://github.com/kujenga/zotero-mcp) | mcp-server | 162 | 2026-08-07 | Zotero Web API MCP server (Python) |
+| [cookjohn/zotero-mcp](https://github.com/cookjohn/zotero-mcp) | plugin | 1302 | 2026-11-12 | Deep integration between Zotero and AI assistants |
+| [cookjohn/cnki-skills](https://github.com/cookjohn/cnki-skills) | skill-suite | 1114 | 2026-03-13 | CNKI search, PDFs, and Zotero export |
+| [cookjohn/gs-skills](https://github.com/cookjohn/gs-skills) | skill-suite | 554 | 2026-03-13 | Google Scholar search, citation tracking, and Zotero export |
+| [introfini/ZotSeek](https://github.com/introfini/ZotSeek) | plugin | 246 | 2026-11-28 | Zotero semantic search with local privacy and built-in MCP |
+| [kaliaboi/mcp-zotero](https://github.com/kaliaboi/mcp-zotero) | mcp-server | 164 | 2025-02-04 | Connect Claude Desktop to Zotero Cloud |
+| [kujenga/zotero-mcp](https://github.com/kujenga/zotero-mcp) | mcp-server | 162 | 2026-11-30 | Zotero Web API MCP server (Python) |
 | [TonybotNi/ZotLink](https://github.com/TonybotNi/ZotLink) | mcp-server | 137 | 2025-10-12 | Save arXiv, CVF, bioRxiv, and medRxiv papers to Zotero |
 | [dralkh/seerai](https://github.com/dralkh/seerai) | plugin | 97 | 2026-10-06 | Zotero AI plugin, RAG, OCR, systematic reviews, MCP, skills |
 | [gyger/mcp-pyzotero](https://github.com/gyger/mcp-pyzotero) (archived) | mcp-server | 56 | 2025-11-20 | Local Zotero MCP connector |
-| [Xevos117/mcp-zotero](https://github.com/Xevos117/mcp-zotero) | mcp-server | 42 | 2026-11-23 | Zotero library operations, DOI, PDF, Unpaywall, docx citation fields |
+| [Xevos117/mcp-zotero](https://github.com/Xevos117/mcp-zotero) | mcp-server | 43 | 2026-11-24 | Zotero library operations, DOI, PDF, Unpaywall, docx citation fields |
 | [cookjohn/pm-skills](https://github.com/cookjohn/pm-skills) | skill-suite | 19 | 2026-03-13 | PubMed literature search, citation export, Zotero |
 
 ## Bioinformatics / Omics / Single-Cell Skills
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills) (archived) | skill-suite | 1243 | 2026-08-15 | RNA-seq, scRNA, variant, multi-omics |
-| [ClawBio/ClawBio](https://github.com/ClawBio/ClawBio) | skill-suite | 1188 | 2026-11-22 | Bioinformatics-native agent skill library: 95 skills with demo data, Galaxy tool wrappers, pip/conda install, Claude Code plugin and MCP server |
-| [jaechang-hits/SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) | skill-suite | 395 | 2026-11-23 | 197 life-science and bioinformatics skills |
+| [GPTomics/bioSkills](https://github.com/GPTomics/bioSkills) (archived) | skill-suite | 1250 | 2026-08-15 | RNA-seq, scRNA, variant, multi-omics |
+| [ClawBio/ClawBio](https://github.com/ClawBio/ClawBio) | skill-suite | 1193 | 2026-11-30 | Bioinformatics-native agent skill library: 95 skills with demo data, Galaxy tool wrappers, pip/conda install, Claude Code plugin and MCP server |
+| [jaechang-hits/SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) | skill-suite | 400 | 2026-11-25 | 197 life-science and bioinformatics skills |
 | [TianGzlab/OmicsClaw](https://github.com/TianGzlab/OmicsClaw) | agent-app | 161 | 2026-10-07 | Multi-omics analysis through manuscript generation |
 | [swaruplab/operon](https://github.com/swaruplab/operon) | agent-app | 104 | 2026-10-11 | Claude Code bioinformatics IDE and protocols |
 | [variomeanalytics/bioinformatics-agent-skills](https://github.com/variomeanalytics/bioinformatics-agent-skills) | mcp-server | 63 | 2026-04-18 | Knowledge graph over 78 bioinformatics workflows |
 | [cafferychen777/ChatSpatial](https://github.com/cafferychen777/ChatSpatial) | mcp-server | 49 | 2026-10-20 | Natural-language analysis for spatial transcriptomics |
 | [ma-compbio-lab/SkillFoundry](https://github.com/ma-compbio-lab/SkillFoundry) | framework | 46 | 2026-09-14 | Computational biology skill discovery and validation |
 | [scmcphub/scmcp](https://github.com/scmcphub/scmcp) | mcp-suite | 16 | 2025-07-10 | Natural-language scRNA-seq analysis MCP; also the shared AnnData backend for scanpy-mcp, liana-mcp, and cellrank-mcp |
-| [Bioconductor/ai-agent-skills](https://github.com/Bioconductor/ai-agent-skills) | skill-suite | 10 | 2026-11-21 | R/Bioconductor and statistical bioinformatics |
+| [Bioconductor/ai-agent-skills](https://github.com/Bioconductor/ai-agent-skills) | skill-suite | 10 | 2026-11-24 | R/Bioconductor and statistical bioinformatics |
 | [scmcphub/scanpy-mcp](https://github.com/scmcphub/scanpy-mcp) | mcp-server | 2 | 2025-06-27 | Scanpy MCP covering IO, preprocessing, clustering, differential expression, and plotting |
 
 ## Protein Design / Structural Biology
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [adaptyvbio/protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) | skill-suite | 174 | 2026-06-11 | Adaptyv Bio skill suite for protein design workflows |
+| [adaptyvbio/protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) | skill-suite | 175 | 2026-06-11 | Adaptyv Bio skill suite for protein design workflows |
 | [001TMF/blatant-why](https://github.com/001TMF/blatant-why) | agent-app | 122 | 2026-10-16 | Multi-agent biologics design campaigns orchestrating BoltzGen, PXDesign, Protenix, and cloud tools for antibodies, nanobodies, and de novo binders |
-| [charlesxu90/ProteinMCP](https://github.com/charlesxu90/ProteinMCP) | framework | 75 | 2026-05-01 | Agentic framework for autonomous protein engineering with Claude Code workflow skills and 38 supported MCPs |
+| [charlesxu90/ProteinMCP](https://github.com/charlesxu90/ProteinMCP) | framework | 77 | 2026-05-01 | Agentic framework for autonomous protein engineering with Claude Code workflow skills and 38 supported MCPs |
 | [vrtejus/pymol-mcp](https://github.com/vrtejus/pymol-mcp) | mcp-server | 69 | 2025-03-18 | Drive PyMOL from Claude: load structures, change representations, measure, align, and run Python inside PyMOL |
-| [PDBeurope/PDBe-MCP-Servers](https://github.com/PDBeurope/PDBe-MCP-Servers) | mcp-server | 47 | 2026-11-15 | PDBe and protein structures |
+| [PDBeurope/PDBe-MCP-Servers](https://github.com/PDBeurope/PDBe-MCP-Servers) | mcp-server | 48 | 2026-11-15 | PDBe and protein structures |
 | [Augmented-Nature/AlphaFold-MCP-Server](https://github.com/Augmented-Nature/AlphaFold-MCP-Server) | mcp-server | 38 | 2025-12-21 | Unofficial AlphaFold DB MCP for predicted structures and confidence metrics (Node.js) |
 | [Augmented-Nature/PDB-MCP-Server](https://github.com/Augmented-Nature/PDB-MCP-Server) | mcp-server | 28 | 2025-12-21 | Unofficial RCSB PDB MCP for structure search and metadata (Node.js) |
 | [jasonkim8652/protein-design-mcp](https://github.com/jasonkim8652/protein-design-mcp) | mcp-server | 19 | 2026-10-01 | Protein binder design MCP chaining RFdiffusion, ProteinMPNN, ESMFold, and AlphaFold2 |
 | [cyanheads/protein-mcp-server](https://github.com/cyanheads/protein-mcp-server) | mcp-server | 6 | 2026-11-14 | PDB and AlphaFold protein structure and annotation federation |
 | [PabloPauling/posebusters-mcp-server](https://github.com/PabloPauling/posebusters-mcp-server) | mcp-server | 5 | 2025-07-14 | PoseBusters molecular pose validation |
-| [smaniches/alphafold-sovereign-mcp](https://github.com/smaniches/alphafold-sovereign-mcp) | mcp-server | 5 | 2026-11-23 | AlphaFold DB plus eight public sources with a local knowledge graph |
+| [smaniches/alphafold-sovereign-mcp](https://github.com/smaniches/alphafold-sovereign-mcp) | mcp-server | 4 | 2026-11-30 | AlphaFold DB plus eight public sources with a local knowledge graph |
 
 ## Pipelines / Sequence & Genome Tool MCP
 
@@ -154,16 +154,16 @@ Refresh of 2026-11-23 compared with 2026-11-16. Full history: [CHANGELOG.md](CHA
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) | skill-suite | 3123 | 2026-07-21 | Large OpenClaw medical AI skills collection |
-| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | skill-suite | 2083 | 2026-11-20 | Medical research, protocols, data analysis, and academic writing |
-| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | tool | 1802 | 2026-11-23 | Tool universe for biomedical AI scientists |
-| [LeonChaoX/qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills) | skill-suite | 1061 | 2026-07-20 | 177 academic research skills, including bioinformatics, drug discovery, and clinical medicine |
-| [genomoncology/biomcp](https://github.com/genomoncology/biomcp) | mcp-server | 685 | 2026-11-10 | BioMCP for clinical trials, genomic data, and medical literature |
+| [FreedomIntelligence/OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) | skill-suite | 3130 | 2026-07-21 | Large OpenClaw medical AI skills collection |
+| [aipoch/medical-research-skills](https://github.com/aipoch/medical-research-skills) | skill-suite | 2098 | 2026-11-20 | Medical research, protocols, data analysis, and academic writing |
+| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | tool | 1813 | 2026-11-30 | Tool universe for biomedical AI scientists |
+| [LeonChaoX/qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills) | skill-suite | 1081 | 2026-07-20 | 177 academic research skills, including bioinformatics, drug discovery, and clinical medicine |
+| [genomoncology/biomcp](https://github.com/genomoncology/biomcp) | mcp-server | 687 | 2026-11-10 | BioMCP for clinical trials, genomic data, and medical literature |
 | [Cicatriiz/healthcare-mcp-public](https://github.com/Cicatriiz/healthcare-mcp-public) | mcp-server | 133 | 2025-08-16 | Medical data from FDA, PubMed, medRxiv, clinical trials, ICD-10, and related sources |
 | [JamesANZ/medical-mcp](https://github.com/JamesANZ/medical-mcp) | mcp-server | 122 | 2026-10-15 | FDA, WHO, PubMed, Google Scholar, RxNorm |
-| [cyanheads/clinicaltrialsgov-mcp-server](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) | mcp-server | 102 | 2026-11-21 | ClinicalTrials.gov search, details, results, and patient matching |
-| [lynnlangit/precision-medicine-mcp](https://github.com/lynnlangit/precision-medicine-mcp) | mcp-suite | 25 | 2026-08-25 | Precision medicine across multi-omics, genomics, and spatial transcriptomics |
-| [pascalwhoop/medical-mcps](https://github.com/pascalwhoop/medical-mcps) | mcp-suite | 25 | 2026-09-01 | MCP tool collection for major biomedical databases |
+| [cyanheads/clinicaltrialsgov-mcp-server](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) | mcp-server | 103 | 2026-11-28 | ClinicalTrials.gov search, details, results, and patient matching |
+| [lynnlangit/precision-medicine-mcp](https://github.com/lynnlangit/precision-medicine-mcp) | mcp-suite | 26 | 2026-08-25 | Precision medicine across multi-omics, genomics, and spatial transcriptomics |
+| [pascalwhoop/medical-mcps](https://github.com/pascalwhoop/medical-mcps) | mcp-suite | 25 | 2026-11-27 | MCP tool collection for major biomedical databases |
 | [JackKuo666/ClinicalTrials-MCP-Server](https://github.com/JackKuo666/ClinicalTrials-MCP-Server) | mcp-server | 18 | 2025-04-09 | ClinicalTrials.gov search and study detail MCP (Python) |
 | [HolobiomicsLab/asb-skill-collections](https://github.com/HolobiomicsLab/asb-skill-collections) | skill-suite | 16 | 2026-11-16 | Evidence-grounded skill and tool collections for scientific AI agents |
 
@@ -181,53 +181,53 @@ Refresh of 2026-11-23 compared with 2026-11-16. Full history: [CHANGELOG.md](CHA
 | [longevity-genie/holy-bio-mcp](https://github.com/longevity-genie/holy-bio-mcp) | mcp-suite | 20 | 2025-07-14 | Umbrella for the Holy Bio MCP family (gget, BioThings, OpenGenes, SynergyAge, pharmacology); Bio x AI Hackathon 2025 winner |
 | [tamerh/biobtree](https://github.com/tamerh/biobtree) | mcp-server | 20 | 2026-11-12 | BioBTree v2, 70+ biomedical datasets |
 | [nickzren/opentargets-mcp](https://github.com/nickzren/opentargets-mcp) | mcp-server | 19 | 2026-10-09 | Open Targets MCP for target-disease associations and drug evidence |
-| [cyanheads/pubchem-mcp-server](https://github.com/cyanheads/pubchem-mcp-server) | mcp-server | 13 | 2026-11-13 | PubChem compounds, properties, safety, and bioactivity |
-| [Augmented-Nature/Reactome-MCP-Server](https://github.com/Augmented-Nature/Reactome-MCP-Server) | mcp-server | 12 | 2025-12-21 | Unofficial Reactome MCP over the Content Service for curated pathway data |
+| [Augmented-Nature/Reactome-MCP-Server](https://github.com/Augmented-Nature/Reactome-MCP-Server) | mcp-server | 13 | 2025-12-21 | Unofficial Reactome MCP over the Content Service for curated pathway data |
+| [cyanheads/pubchem-mcp-server](https://github.com/cyanheads/pubchem-mcp-server) | mcp-server | 13 | 2026-11-24 | PubChem compounds, properties, safety, and bioactivity |
 | [longevity-genie/synergy-age-mcp](https://github.com/longevity-genie/synergy-age-mcp) | mcp-server | 10 | 2025-08-25 | SynergyAge MCP for genetic interventions and their combined effects on lifespan |
 | [donbr/lifesciences-research](https://github.com/donbr/lifesciences-research) | mcp-suite | 9 | 2026-11-13 | Open Targets, ChEMBL, UniProt |
 | [Augmented-Nature/SureChEMBL-MCP-Server](https://github.com/Augmented-Nature/SureChEMBL-MCP-Server) | mcp-server | 8 | 2025-12-21 | Unofficial SureChEMBL MCP for chemical patent search (Node.js) |
 | [effieklimi/ensembl-mcp-server](https://github.com/effieklimi/ensembl-mcp-server) | mcp-server | 8 | 2026-02-11 | Ensembl REST MCP for genes, sequences, variants, and comparative genomics (TypeScript) |
 | [hlydecker/ucsc-genome-mcp](https://github.com/hlydecker/ucsc-genome-mcp) | mcp-server | 7 | 2025-11-13 | UCSC Genome Browser API MCP for tracks and sequence lookups |
 | [longevity-genie/pharmacology-mcp](https://github.com/longevity-genie/pharmacology-mcp) | mcp-server | 6 | 2025-09-02 | Pharmacology database MCP from the Holy Bio MCP family (targets, ligands, interactions) |
-| [EBISPOT/GrEBI](https://github.com/EBISPOT/GrEBI) | mcp-server | 5 | 2026-11-09 | biomedical data integration, API/MCP server |
+| [EBISPOT/GrEBI](https://github.com/EBISPOT/GrEBI) | mcp-server | 5 | 2026-11-25 | biomedical data integration, API/MCP server |
 | [Augmented-Nature/STRING-db-MCP-Server](https://github.com/Augmented-Nature/STRING-db-MCP-Server) | mcp-server | 4 | 2025-12-21 | Unofficial STRING MCP: protein interaction networks, functional enrichment, and homolog lookup |
 | [Lucas-Servi/kegg-mcp-server-python](https://github.com/Lucas-Servi/kegg-mcp-server-python) | mcp-server | 3 | 2026-10-27 | KEGG REST MCP for pathways, genes, and compounds (Python) |
-| [smaniches/uniprot-mcp](https://github.com/smaniches/uniprot-mcp) | mcp-server | 3 | 2026-11-12 | Auditable UniProt MCP with release pinning and offline replay |
+| [smaniches/uniprot-mcp](https://github.com/smaniches/uniprot-mcp) | mcp-server | 3 | 2026-11-23 | Auditable UniProt MCP with release pinning and offline replay |
 
 ## Research Agent Apps / Workspaces
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar) | agent-app | 6093 | 2026-11-23 | Research, experiments, writing, and submission support for Claude Code and Codex CLI |
-| [snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) | agent-app | 4108 | 2026-11-16 | General-purpose biomedical AI agent with retrieval-augmented planning and code execution (Apache-2.0; executes LLM-written code, sandbox recommended) |
-| [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | framework | 3241 | 2026-10-09 | WPS, MS Office, Zotero, academic skills, and document automation |
-| [K-Dense-AI/k-dense-byok](https://github.com/K-Dense-AI/k-dense-byok) | agent-app | 1470 | 2026-10-16 | Desktop AI co-scientist based on scientific-agent-skills |
-| [beita6969/ScienceClaw](https://github.com/beita6969/ScienceClaw) | agent-app | 1033 | 2026-11-20 | Self-evolving research assistant with skills and persistent memory |
-| [AgentTeam-TaichuAI/ScienceClaw](https://github.com/AgentTeam-TaichuAI/ScienceClaw) | agent-app | 684 | 2026-05-09 | Research assistant built with LangChain DeepAgents and sandboxing |
-| [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | agent-app | 312 | 2026-04-04 | Literature reviews, notes, experiment tracking, and paper writing |
-| [WenyuChiou/research-hub](https://github.com/WenyuChiou/research-hub) | agent-app | 71 | 2026-11-22 | Zotero, Obsidian, NotebookLM, CLI/MCP/REST/dashboard |
+| [Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar) | agent-app | 6130 | 2026-11-27 | Research, experiments, writing, and submission support for Claude Code and Codex CLI |
+| [snap-stanford/Biomni](https://github.com/snap-stanford/Biomni) | agent-app | 4117 | 2026-11-23 | General-purpose biomedical AI agent with retrieval-augmented planning and code execution (Apache-2.0; executes LLM-written code, sandbox recommended) |
+| [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | framework | 3294 | 2026-10-09 | WPS, MS Office, Zotero, academic skills, and document automation |
+| [K-Dense-AI/k-dense-byok](https://github.com/K-Dense-AI/k-dense-byok) | agent-app | 1485 | 2026-10-16 | Desktop AI co-scientist based on scientific-agent-skills |
+| [beita6969/ScienceClaw](https://github.com/beita6969/ScienceClaw) | agent-app | 1034 | 2026-11-23 | Self-evolving research assistant with skills and persistent memory |
+| [AgentTeam-TaichuAI/ScienceClaw](https://github.com/AgentTeam-TaichuAI/ScienceClaw) | agent-app | 688 | 2026-05-09 | Research assistant built with LangChain DeepAgents and sandboxing |
+| [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | agent-app | 311 | 2026-04-04 | Literature reviews, notes, experiment tracking, and paper writing |
+| [WenyuChiou/research-hub](https://github.com/WenyuChiou/research-hub) | agent-app | 73 | 2026-11-30 | Zotero, Obsidian, NotebookLM, CLI/MCP/REST/dashboard |
 
 ## Figures / PDF / LaTeX / Research Artifact Tools
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | tool | 38611 | 2026-11-23 | Scientific PDF translation that preserves layout, with MCP, Docker, and Zotero support |
-| [llmsresearch/paperbanana](https://github.com/llmsresearch/paperbanana) | tool | 2506 | 2026-09-17 | Automated academic figures, diagrams, and research visuals |
-| [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) | skill | 185 | 2026-09-05 | Scientific plotting skill for Claude, Codex, and Cursor |
+| [PDFMathTranslate/PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | tool | 38790 | 2026-11-30 | Scientific PDF translation that preserves layout, with MCP, Docker, and Zotero support |
+| [llmsresearch/paperbanana](https://github.com/llmsresearch/paperbanana) | tool | 2515 | 2026-09-17 | Automated academic figures, diagrams, and research visuals |
+| [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) | skill | 188 | 2026-09-05 | Scientific plotting skill for Claude, Codex, and Cursor |
 
 ## Awesome Lists / Registries / Further Discovery
 
 | repo | type | stars | last push | focus / notes |
 |---|---|---:|---|---|
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | directory | 98411 | 2026-11-23 | General MCP directory with Biology, Medicine, and Bioinformatics sections |
-| [WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) | directory | 691 | 2026-11-18 | literature review, research design, manuscript writing |
-| [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | registry | 655 | 2026-11-20 | Claude life-sciences MCP and skills directory |
-| [InternScience/Awesome-Scientific-Skills](https://github.com/InternScience/Awesome-Scientific-Skills) | directory | 602 | 2026-08-13 | Scientific research agent skills directory |
-| [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | directory | 228 | 2026-07-01 | Biomedical agent skills directory covering genomics, proteomics, single-cell analysis, clinical AI, and protein design |
-| [Epsilon617/Codex-Academic-Skills](https://github.com/Epsilon617/Codex-Academic-Skills) | skill-suite | 202 | 2026-06-16 | Codex research-oriented skills directory |
-| [GoekeLab/awesome-genomic-skills](https://github.com/GoekeLab/awesome-genomic-skills) | directory | 137 | 2026-09-22 | genomics/bioinformatics agent skills, MCP, benchmarks |
-| [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills) | directory | 73 | 2026-11-22 | Academic agent skills organized by the research lifecycle |
-| [JuneYaooo/awesome-medical-ai-skills](https://github.com/JuneYaooo/awesome-medical-ai-skills) | directory | 25 | 2026-11-19 | Curated medical and healthcare agent skills, MCP servers, and tools |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | directory | 98662 | 2026-11-30 | General MCP directory with Biology, Medicine, and Bioinformatics sections |
+| [WenyuChiou/ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) | directory | 708 | 2026-11-30 | literature review, research design, manuscript writing |
+| [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | registry | 661 | 2026-11-20 | Claude life-sciences MCP and skills directory |
+| [InternScience/Awesome-Scientific-Skills](https://github.com/InternScience/Awesome-Scientific-Skills) | directory | 608 | 2026-08-13 | Scientific research agent skills directory |
+| [BioTender-max/awesome-bio-agent-skills](https://github.com/BioTender-max/awesome-bio-agent-skills) | directory | 233 | 2026-11-28 | Biomedical agent skills directory covering genomics, proteomics, single-cell analysis, clinical AI, and protein design |
+| [Epsilon617/Codex-Academic-Skills](https://github.com/Epsilon617/Codex-Academic-Skills) | skill-suite | 204 | 2026-06-16 | Codex research-oriented skills directory |
+| [GoekeLab/awesome-genomic-skills](https://github.com/GoekeLab/awesome-genomic-skills) | directory | 138 | 2026-09-22 | genomics/bioinformatics agent skills, MCP, benchmarks |
+| [O0000-code/awesome-academic-skills](https://github.com/O0000-code/awesome-academic-skills) | directory | 77 | 2026-11-29 | Academic agent skills organized by the research lifecycle |
+| [JuneYaooo/awesome-medical-ai-skills](https://github.com/JuneYaooo/awesome-medical-ai-skills) | directory | 24 | 2026-11-27 | Curated medical and healthcare agent skills, MCP servers, and tools |
 | [biocontext-ai/registry](https://github.com/biocontext-ai/registry) | registry | 23 | 2026-11-22 | BioContextAI registry of biomedical MCP servers; also a discovery source for this catalog |
 | [Harsh9005/awesome-scientific-ai-tools](https://github.com/Harsh9005/awesome-scientific-ai-tools) | directory | 10 | 2026-05-15 | AI tools, MCP servers, and agent skills for scientific research |
 | [chrisliu298/awesome-research-agents](https://github.com/chrisliu298/awesome-research-agents) | directory | 5 | 2026-05-19 | research agents, skill libraries, autonomous research loops, paper-writing pipelines |
