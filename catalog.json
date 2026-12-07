@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "refreshed_at": "2026-11-30T13:55:13Z",
+ "refreshed_at": "2026-12-07T13:44:43Z",
  "categories": [
   {
    "en": "General Research / AI4S Skill Suites",
@@ -143,7 +143,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "54yyyu/zotero-mcp",
@@ -157,12 +157,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 6130,
-   "forks": 483,
-   "open_issues": 73,
+   "stars": 6323,
+   "forks": 506,
+   "open_issues": 91,
    "created_at": "2025-03-22",
-   "pushed_at": "2026-11-24",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-02",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -187,7 +187,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "adaptyvbio/protein-design-skills",
@@ -224,7 +224,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "afrise/academic-search-mcp-server",
@@ -238,12 +238,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 120,
+   "stars": 119,
    "forks": 12,
    "open_issues": 3,
    "created_at": "2025-02-07",
    "pushed_at": "2025-02-12",
-   "updated_at": "2026-11-27",
+   "updated_at": "2026-11-30",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "Python",
@@ -263,7 +263,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "AgentTeam-TaichuAI/ScienceClaw",
@@ -277,12 +277,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 688,
+   "stars": 692,
    "forks": 76,
    "open_issues": 15,
    "created_at": "2026-03-13",
    "pushed_at": "2026-05-09",
-   "updated_at": "2026-11-28",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "",
    "language": "Python",
@@ -316,7 +316,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "AGISAFETYLAB/Paper-Writing-skill",
@@ -348,7 +348,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "ai4s-research/ai4s-skills",
@@ -362,12 +362,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 277,
+   "stars": 282,
    "forks": 27,
    "open_issues": 0,
    "created_at": "2026-06-27",
    "pushed_at": "2026-07-28",
-   "updated_at": "2026-11-25",
+   "updated_at": "2026-12-05",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -395,7 +395,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "aipoch/medical-research-skills",
@@ -409,12 +409,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 2098,
-   "forks": 206,
+   "stars": 2118,
+   "forks": 210,
    "open_issues": 9,
    "created_at": "2026-02-04",
    "pushed_at": "2026-11-20",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -441,7 +441,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "akapet00/semantic-scholar-mcp",
@@ -473,7 +473,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
@@ -487,12 +487,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 86,
+   "stars": 94,
    "forks": 18,
-   "open_issues": 5,
+   "open_issues": 3,
    "created_at": "2026-03-16",
-   "pushed_at": "2026-11-11",
-   "updated_at": "2026-11-19",
+   "pushed_at": "2026-12-03",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -526,7 +526,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "ammawla/encode-toolkit",
@@ -575,7 +575,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "andybrandt/mcp-simple-pubmed",
@@ -589,12 +589,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 172,
+   "stars": 173,
    "forks": 33,
    "open_issues": 2,
    "created_at": "2024-12-11",
    "pushed_at": "2026-11-12",
-   "updated_at": "2026-11-27",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -607,7 +607,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "anthropics/life-sciences",
@@ -621,12 +621,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 661,
-   "forks": 123,
+   "stars": 675,
+   "forks": 125,
    "open_issues": 24,
    "created_at": "2025-10-17",
    "pushed_at": "2026-11-20",
-   "updated_at": "2026-11-29",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "",
    "language": "Python",
@@ -639,7 +639,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "aringadre76/mcp-for-research",
@@ -658,7 +658,7 @@
    "open_issues": 1,
    "created_at": "2025-08-19",
    "pushed_at": "2026-05-12",
-   "updated_at": "2026-11-03",
+   "updated_at": "2026-12-01",
    "archived": false,
    "license": "MIT",
    "language": "JavaScript",
@@ -671,7 +671,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/AlphaFold-MCP-Server",
@@ -711,7 +711,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/Augmented-Nature-UniProt-MCP-Server",
@@ -754,7 +754,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/ChEMBL-MCP-Server",
@@ -793,7 +793,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/PDB-MCP-Server",
@@ -832,7 +832,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/Reactome-MCP-Server",
@@ -864,7 +864,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/STRING-db-MCP-Server",
@@ -896,7 +896,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Augmented-Nature/SureChEMBL-MCP-Server",
@@ -936,7 +936,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "beita6969/ScienceClaw",
@@ -950,12 +950,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 1034,
-   "forks": 110,
-   "open_issues": 11,
+   "stars": 1038,
+   "forks": 111,
+   "open_issues": 12,
    "created_at": "2026-03-11",
-   "pushed_at": "2026-11-23",
-   "updated_at": "2026-11-28",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "MIT",
    "language": "TypeScript",
@@ -983,7 +983,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "benedict2310/Scientific-Papers-MCP",
@@ -997,12 +997,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 65,
-   "forks": 9,
+   "stars": 66,
+   "forks": 8,
    "open_issues": 1,
    "created_at": "2025-05-26",
    "pushed_at": "2025-08-14",
-   "updated_at": "2026-11-26",
+   "updated_at": "2026-12-02",
    "archived": false,
    "license": "",
    "language": "TypeScript",
@@ -1020,7 +1020,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "bio-mcp/bio-mcp-blast",
@@ -1052,7 +1052,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "bio-mcp/bio-mcp-bwa",
@@ -1084,7 +1084,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Bioconductor/ai-agent-skills",
@@ -1120,7 +1120,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "biocontext-ai/knowledgebase-mcp",
@@ -1160,7 +1160,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "biocontext-ai/meta-mcp",
@@ -1193,7 +1193,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "biocontext-ai/registry",
@@ -1208,8 +1208,8 @@
    "domain": "bio",
    "pinned": false,
    "stars": 23,
-   "forks": 32,
-   "open_issues": 14,
+   "forks": 35,
+   "open_issues": 17,
    "created_at": "2025-07-15",
    "pushed_at": "2026-11-22",
    "updated_at": "2026-11-09",
@@ -1233,7 +1233,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "BioTender-max/awesome-bio-agent-skills",
@@ -1247,12 +1247,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 233,
-   "forks": 41,
+   "stars": 235,
+   "forks": 42,
    "open_issues": 4,
    "created_at": "2026-05-25",
    "pushed_at": "2026-11-28",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-02",
    "archived": false,
    "license": "other",
    "language": "Python",
@@ -1286,7 +1286,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "blazickjp/arxiv-mcp-server",
@@ -1300,12 +1300,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 3315,
-   "forks": 266,
+   "stars": 3328,
+   "forks": 263,
    "open_issues": 9,
    "created_at": "2024-11-29",
    "pushed_at": "2026-11-14",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "Apache-2.0",
    "language": "Python",
@@ -1329,7 +1329,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
@@ -1343,12 +1343,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 5331,
-   "forks": 597,
-   "open_issues": 2,
+   "stars": 5504,
+   "forks": 610,
+   "open_issues": 0,
    "created_at": "2026-04-03",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-04",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "other",
    "language": "Stata",
@@ -1369,17 +1369,18 @@
     "reproducible-research",
     "skills-library",
     "social-science",
-    "sociology"
+    "sociology",
+    "statspai"
    ],
    "homepage": "https://copaper.ai",
-   "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. / 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+   "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. / 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
    "notes": "Empirical social science research with 23,000+ agent skills",
    "notes_zh": "实证社会科学研究，23,000+ agent skills",
    "listed_in": 0,
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cafferychen777/ChatSpatial",
@@ -1393,12 +1394,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 49,
+   "stars": 51,
    "forks": 13,
-   "open_issues": 12,
+   "open_issues": 13,
    "created_at": "2025-05-06",
-   "pushed_at": "2026-10-20",
-   "updated_at": "2026-11-16",
+   "pushed_at": "2026-12-01",
+   "updated_at": "2026-12-05",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -1432,7 +1433,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "charlesxu90/ProteinMCP",
@@ -1454,7 +1455,7 @@
    "forks": 13,
    "open_issues": 0,
    "created_at": "2025-11-23",
-   "pushed_at": "2026-05-01",
+   "pushed_at": "2026-12-01",
    "updated_at": "2026-11-30",
    "archived": false,
    "license": "MIT",
@@ -1468,7 +1469,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "chrisblattman/claudeblattman",
@@ -1484,12 +1485,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 498,
+   "stars": 503,
    "forks": 82,
    "open_issues": 4,
    "created_at": "2026-02-22",
    "pushed_at": "2026-11-18",
-   "updated_at": "2026-11-29",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -1511,7 +1512,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "chrisliu298/awesome-research-agents",
@@ -1564,7 +1565,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "chtc66/academic-skills",
@@ -1578,12 +1579,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 379,
-   "forks": 27,
+   "stars": 380,
+   "forks": 28,
    "open_issues": 1,
    "created_at": "2026-04-05",
    "pushed_at": "2026-04-05",
-   "updated_at": "2026-11-27",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -1596,7 +1597,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Cicatriiz/healthcare-mcp-public",
@@ -1610,12 +1611,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 133,
-   "forks": 38,
+   "stars": 135,
+   "forks": 37,
    "open_issues": 3,
    "created_at": "2025-03-23",
    "pushed_at": "2025-08-16",
-   "updated_at": "2026-11-18",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "JavaScript",
@@ -1647,7 +1648,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "ClawBio/ClawBio",
@@ -1667,12 +1668,12 @@
    ],
    "domain": "bio",
    "pinned": false,
-   "stars": 1193,
-   "forks": 300,
-   "open_issues": 87,
+   "stars": 1208,
+   "forks": 332,
+   "open_issues": 128,
    "created_at": "2026-02-25",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "other",
    "language": "Python",
@@ -1694,7 +1695,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cLin-c/paper-skill",
@@ -1708,12 +1709,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 153,
+   "stars": 155,
    "forks": 12,
    "open_issues": 3,
    "created_at": "2026-06-12",
    "pushed_at": "2026-11-09",
-   "updated_at": "2026-11-29",
+   "updated_at": "2026-12-05",
    "archived": false,
    "license": "MIT",
    "language": "HTML",
@@ -1735,7 +1736,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cookjohn/cnki-skills",
@@ -1749,12 +1750,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 1114,
-   "forks": 94,
+   "stars": 1132,
+   "forks": 95,
    "open_issues": 8,
    "created_at": "2026-02-28",
    "pushed_at": "2026-03-13",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "",
    "language": "Python",
@@ -1767,7 +1768,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cookjohn/gs-skills",
@@ -1781,12 +1782,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 554,
+   "stars": 555,
    "forks": 30,
    "open_issues": 2,
    "created_at": "2026-03-04",
    "pushed_at": "2026-03-13",
-   "updated_at": "2026-11-28",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -1799,7 +1800,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cookjohn/pm-skills",
@@ -1831,7 +1832,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cookjohn/zotero-mcp",
@@ -1846,12 +1847,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 1302,
+   "stars": 1307,
    "forks": 106,
-   "open_issues": 14,
+   "open_issues": 17,
    "created_at": "2025-08-14",
    "pushed_at": "2026-11-12",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "MIT",
    "language": "TypeScript",
@@ -1868,7 +1869,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cyanheads/clinicaltrialsgov-mcp-server",
@@ -1882,12 +1883,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 103,
+   "stars": 102,
    "forks": 24,
-   "open_issues": 6,
+   "open_issues": 8,
    "created_at": "2025-06-17",
-   "pushed_at": "2026-11-28",
-   "updated_at": "2026-11-27",
+   "pushed_at": "2026-12-03",
+   "updated_at": "2026-12-03",
    "archived": false,
    "license": "Apache-2.0",
    "language": "TypeScript",
@@ -1915,7 +1916,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cyanheads/protein-mcp-server",
@@ -1931,7 +1932,7 @@
    "pinned": false,
    "stars": 6,
    "forks": 1,
-   "open_issues": 4,
+   "open_issues": 6,
    "created_at": "2025-10-02",
    "pushed_at": "2026-11-14",
    "updated_at": "2026-11-04",
@@ -1968,7 +1969,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cyanheads/pubchem-mcp-server",
@@ -1984,9 +1985,9 @@
    "pinned": false,
    "stars": 13,
    "forks": 5,
-   "open_issues": 2,
+   "open_issues": 9,
    "created_at": "2025-06-30",
-   "pushed_at": "2026-11-24",
+   "pushed_at": "2026-12-04",
    "updated_at": "2026-11-11",
    "archived": false,
    "license": "Apache-2.0",
@@ -2010,7 +2011,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "cyanheads/pubmed-mcp-server",
@@ -2024,12 +2025,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 172,
-   "forks": 26,
-   "open_issues": 10,
+   "stars": 175,
+   "forks": 27,
+   "open_issues": 8,
    "created_at": "2025-05-24",
-   "pushed_at": "2026-11-24",
-   "updated_at": "2026-11-29",
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-05",
    "archived": false,
    "license": "Apache-2.0",
    "language": "TypeScript",
@@ -2062,7 +2063,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "dailycafi/biomed-paper-writing-skill",
@@ -2094,7 +2095,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Darkroaster/pubmearch",
@@ -2126,7 +2127,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Dianel555/paper-search-mcp-nodejs",
@@ -2170,7 +2171,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "donbr/lifesciences-research",
@@ -2184,12 +2185,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 9,
+   "stars": 10,
    "forks": 2,
    "open_issues": 2,
    "created_at": "2026-01-07",
    "pushed_at": "2026-11-13",
-   "updated_at": "2026-11-12",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -2217,7 +2218,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "dralkh/seerai",
@@ -2271,7 +2272,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Dsadd4/AgentFigureGallery",
@@ -2288,12 +2289,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 188,
+   "stars": 190,
    "forks": 9,
    "open_issues": 2,
    "created_at": "2026-05-01",
    "pushed_at": "2026-09-05",
-   "updated_at": "2026-11-26",
+   "updated_at": "2026-12-05",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -2327,7 +2328,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "EBISPOT/GrEBI",
@@ -2344,9 +2345,9 @@
    "pinned": false,
    "stars": 5,
    "forks": 4,
-   "open_issues": 14,
+   "open_issues": 16,
    "created_at": "2023-12-31",
-   "pushed_at": "2026-11-25",
+   "pushed_at": "2026-12-04",
    "updated_at": "2026-11-09",
    "archived": false,
    "license": "Apache-2.0",
@@ -2369,7 +2370,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "effieklimi/ensembl-mcp-server",
@@ -2410,7 +2411,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Epsilon617/Codex-Academic-Skills",
@@ -2426,12 +2427,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 204,
-   "forks": 10,
+   "stars": 207,
+   "forks": 11,
    "open_issues": 2,
    "created_at": "2026-03-08",
    "pushed_at": "2026-06-16",
-   "updated_at": "2026-11-26",
+   "updated_at": "2026-12-05",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -2451,7 +2452,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "fakerqwq/social-science-paper-writing-skill",
@@ -2465,12 +2466,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 512,
-   "forks": 22,
+   "stars": 528,
+   "forks": 23,
    "open_issues": 1,
    "created_at": "2026-06-01",
    "pushed_at": "2026-06-02",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "",
    "language": "",
@@ -2483,7 +2484,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "fcakyon/phd-skills",
@@ -2497,12 +2498,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 493,
+   "stars": 499,
    "forks": 42,
    "open_issues": 0,
    "created_at": "2026-03-11",
-   "pushed_at": "2026-11-29",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -2536,7 +2537,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "fcakyon/labrat",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "FreedomIntelligence/OpenClaw-Medical-Skills",
@@ -2552,12 +2553,12 @@
    ],
    "domain": "bio",
    "pinned": false,
-   "stars": 3130,
+   "stars": 3133,
    "forks": 427,
-   "open_issues": 17,
+   "open_issues": 18,
    "created_at": "2026-03-08",
    "pushed_at": "2026-07-21",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "",
    "language": "Python",
@@ -2579,7 +2580,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "fuhaoda/stats-paper-writing-agent-skills",
@@ -2611,7 +2612,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Galaxy-Dawn/claude-scholar",
@@ -2628,12 +2629,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 6130,
-   "forks": 477,
+   "stars": 6161,
+   "forks": 481,
    "open_issues": 0,
    "created_at": "2026-01-27",
-   "pushed_at": "2026-11-27",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -2659,7 +2660,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "genomoncology/biomcp",
@@ -2673,12 +2674,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 687,
-   "forks": 122,
+   "stars": 691,
+   "forks": 123,
    "open_issues": 3,
    "created_at": "2025-04-01",
    "pushed_at": "2026-11-10",
-   "updated_at": "2026-11-29",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Rust",
@@ -2703,7 +2704,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "GoekeLab/awesome-genomic-skills",
@@ -2717,12 +2718,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 138,
-   "forks": 36,
+   "stars": 140,
+   "forks": 37,
    "open_issues": 7,
    "created_at": "2026-05-28",
    "pushed_at": "2026-09-22",
-   "updated_at": "2026-11-24",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "CC0-1.0",
    "language": "",
@@ -2735,7 +2736,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "google-deepmind/science-skills",
@@ -2749,12 +2750,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 3559,
-   "forks": 413,
-   "open_issues": 3,
+   "stars": 3743,
+   "forks": 432,
+   "open_issues": 5,
    "created_at": "2026-05-13",
    "pushed_at": "2026-11-10",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "Apache-2.0",
    "language": "Python",
@@ -2767,7 +2768,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "GPTomics/bioSkills",
@@ -2782,11 +2783,11 @@
    "domain": "bio",
    "pinned": false,
    "stars": 1250,
-   "forks": 281,
+   "forks": 284,
    "open_issues": 0,
    "created_at": "2026-01-15",
    "pushed_at": "2026-08-15",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": true,
    "license": "MIT",
    "language": "Python",
@@ -2799,7 +2800,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "grll/pubmedmcp",
@@ -2831,7 +2832,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "gyger/mcp-pyzotero",
@@ -2863,7 +2864,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Harsh9005/awesome-scientific-ai-tools",
@@ -2878,8 +2879,8 @@
    "domain": "research",
    "pinned": false,
    "stars": 10,
-   "forks": 13,
-   "open_issues": 10,
+   "forks": 15,
+   "open_issues": 12,
    "created_at": "2026-03-21",
    "pushed_at": "2026-05-15",
    "updated_at": "2026-09-26",
@@ -2911,7 +2912,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "hlydecker/ucsc-genome-mcp",
@@ -2948,7 +2949,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "HolobiomicsLab/asb-skill-collections",
@@ -2996,7 +2997,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "igvteam/igv-mcp",
@@ -3012,7 +3013,7 @@
    "pinned": false,
    "stars": 4,
    "forks": 0,
-   "open_issues": 0,
+   "open_issues": 1,
    "created_at": "2025-10-22",
    "pushed_at": "2025-12-07",
    "updated_at": "2026-10-02",
@@ -3028,7 +3029,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Imbad0202/academic-research-skills",
@@ -3042,12 +3043,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 59111,
-   "forks": 4497,
-   "open_issues": 58,
+   "stars": 59935,
+   "forks": 4539,
+   "open_issues": 67,
    "created_at": "2026-02-26",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "other",
    "language": "Python",
@@ -3069,7 +3070,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Imbad0202/academic-research-skills-codex",
@@ -3085,12 +3086,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 15270,
-   "forks": 658,
-   "open_issues": 2,
+   "stars": 15566,
+   "forks": 668,
+   "open_issues": 3,
    "created_at": "2026-04-25",
    "pushed_at": "2026-11-26",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "other",
    "language": "Python",
@@ -3114,7 +3115,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "InternScience/Awesome-Scientific-Skills",
@@ -3128,12 +3129,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 608,
-   "forks": 58,
-   "open_issues": 15,
+   "stars": 616,
+   "forks": 61,
+   "open_issues": 17,
    "created_at": "2026-03-03",
    "pushed_at": "2026-08-13",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "",
@@ -3153,7 +3154,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "introfini/ZotSeek",
@@ -3168,12 +3169,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 246,
+   "stars": 247,
    "forks": 19,
    "open_issues": 9,
    "created_at": "2025-12-26",
-   "pushed_at": "2026-11-28",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-02",
+   "updated_at": "2026-12-01",
    "archived": false,
    "license": "",
    "language": "TypeScript",
@@ -3207,7 +3208,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JackKuo666/bioRxiv-MCP-Server",
@@ -3239,7 +3240,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JackKuo666/ClinicalTrials-MCP-Server",
@@ -3271,7 +3272,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JackKuo666/medRxiv-MCP-Server",
@@ -3303,7 +3304,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JackKuo666/PubMed-MCP-Server",
@@ -3335,7 +3336,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JackKuo666/semanticscholar-MCP-Server",
@@ -3367,7 +3368,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "jaechang-hits/SciAgent-Skills",
@@ -3417,8 +3418,8 @@
    "notes": "197 life-science and bioinformatics skills",
    "notes_zh": "197 个生命科学/生信 skills",
    "listed_in": 4,
-   "status": "ok",
-   "missing_since": "",
+   "status": "missing",
+   "missing_since": "2026-12-07",
    "renamed_to": "",
    "fetched_at": "2026-11-30"
   },
@@ -3434,12 +3435,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 122,
+   "stars": 123,
    "forks": 39,
    "open_issues": 3,
    "created_at": "2025-07-14",
    "pushed_at": "2026-10-15",
-   "updated_at": "2026-11-13",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "TypeScript",
@@ -3461,7 +3462,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Jason-0409-G/scriptorium",
@@ -3475,12 +3476,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 1,
+   "stars": 2,
    "forks": 0,
    "open_issues": 0,
    "created_at": "2026-06-22",
    "pushed_at": "2026-06-25",
-   "updated_at": "2026-06-25",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -3504,7 +3505,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "jasonkim8652/protein-design-mcp",
@@ -3536,7 +3537,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JhonHander/academic-agent-toolkit",
@@ -3579,7 +3580,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "JuneYaooo/awesome-medical-ai-skills",
@@ -3593,12 +3594,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 24,
-   "forks": 7,
-   "open_issues": 5,
+   "stars": 27,
+   "forks": 9,
+   "open_issues": 2,
    "created_at": "2026-03-22",
-   "pushed_at": "2026-11-27",
-   "updated_at": "2026-11-25",
+   "pushed_at": "2026-12-05",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "CC0-1.0",
    "language": "",
@@ -3611,7 +3612,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "K-Dense-AI/k-dense-byok",
@@ -3625,12 +3626,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 1485,
-   "forks": 198,
+   "stars": 1503,
+   "forks": 200,
    "open_issues": 18,
    "created_at": "2026-03-19",
    "pushed_at": "2026-10-16",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "TypeScript",
@@ -3658,7 +3659,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "K-Dense-AI/scientific-agent-skills",
@@ -3672,12 +3673,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 59038,
-   "forks": 5148,
+   "stars": 59830,
+   "forks": 5217,
    "open_issues": 103,
    "created_at": "2025-10-19",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -3708,7 +3709,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "kaliaboi/mcp-zotero",
@@ -3724,12 +3725,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 164,
+   "stars": 165,
    "forks": 19,
    "open_issues": 14,
    "created_at": "2024-12-19",
    "pushed_at": "2025-02-04",
-   "updated_at": "2026-11-28",
+   "updated_at": "2026-12-01",
    "archived": false,
    "license": "MIT",
    "language": "TypeScript",
@@ -3742,7 +3743,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "kmaneesh/biopython-mcp",
@@ -3774,7 +3775,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "kujenga/zotero-mcp",
@@ -3788,12 +3789,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 162,
+   "stars": 163,
    "forks": 27,
-   "open_issues": 4,
+   "open_issues": 2,
    "created_at": "2025-01-26",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-20",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-03",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -3810,7 +3811,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "LeonChaoX/qinyan-academic-skills",
@@ -3824,12 +3825,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 1081,
+   "stars": 1096,
    "forks": 97,
    "open_issues": 1,
    "created_at": "2026-02-27",
    "pushed_at": "2026-07-20",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -3853,7 +3854,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "lifan0127/ai-research-assistant",
@@ -3867,12 +3868,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 1727,
+   "stars": 1728,
    "forks": 119,
    "open_issues": 103,
    "created_at": "2023-03-28",
    "pushed_at": "2025-04-01",
-   "updated_at": "2026-11-27",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "JavaScript",
@@ -3891,7 +3892,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "llmsresearch/paperbanana",
@@ -3905,12 +3906,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 2515,
-   "forks": 344,
+   "stars": 2521,
+   "forks": 343,
    "open_issues": 13,
    "created_at": "2026-02-04",
    "pushed_at": "2026-09-17",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -3944,7 +3945,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "longevity-genie/biothings-mcp",
@@ -3982,7 +3983,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "longevity-genie/gget-mcp",
@@ -3996,12 +3997,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 33,
+   "stars": 32,
    "forks": 9,
    "open_issues": 7,
    "created_at": "2025-06-06",
    "pushed_at": "2025-10-27",
-   "updated_at": "2026-10-12",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -4014,7 +4015,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "longevity-genie/holy-bio-mcp",
@@ -4046,7 +4047,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "longevity-genie/opengenes-mcp",
@@ -4078,7 +4079,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "longevity-genie/pharmacology-mcp",
@@ -4110,7 +4111,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "longevity-genie/synergy-age-mcp",
@@ -4142,7 +4143,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "lstudlo/ScholarMCP",
@@ -4183,7 +4184,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Lucas-Servi/kegg-mcp-server-python",
@@ -4215,7 +4216,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "luwill/research-skills",
@@ -4229,12 +4230,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 894,
-   "forks": 106,
+   "stars": 896,
+   "forks": 105,
    "open_issues": 3,
    "created_at": "2026-01-13",
    "pushed_at": "2026-11-06",
-   "updated_at": "2026-11-26",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "",
    "language": "Python",
@@ -4247,7 +4248,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "lynnlangit/precision-medicine-mcp",
@@ -4285,7 +4286,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "ma-compbio-lab/SkillFoundry",
@@ -4326,7 +4327,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "masa-med-ai/pubmed-systematic-review",
@@ -4358,7 +4359,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Master-cai/Research-Paper-Writing-Skills",
@@ -4375,12 +4376,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 8688,
-   "forks": 404,
+   "stars": 8865,
+   "forks": 407,
    "open_issues": 0,
    "created_at": "2026-03-05",
    "pushed_at": "2026-06-23",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "",
@@ -4393,7 +4394,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "MetaQiu/Trivium",
@@ -4428,7 +4429,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "mims-harvard/ToolUniverse",
@@ -4443,12 +4444,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 1813,
+   "stars": 1822,
    "forks": 283,
-   "open_issues": 10,
+   "open_issues": 3,
    "created_at": "2025-03-03",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-29",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "Apache-2.0",
    "language": "Python",
@@ -4478,7 +4479,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "MuiseDestiny/zotero-gpt",
@@ -4492,12 +4493,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 7545,
+   "stars": 7552,
    "forks": 315,
-   "open_issues": 3,
+   "open_issues": 4,
    "created_at": "2023-03-28",
    "pushed_at": "2026-11-17",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "TypeScript",
@@ -4514,7 +4515,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "nickzren/opentargets-mcp",
@@ -4532,7 +4533,7 @@
    "forks": 8,
    "open_issues": 0,
    "created_at": "2025-05-15",
-   "pushed_at": "2026-10-09",
+   "pushed_at": "2026-12-05",
    "updated_at": "2026-10-09",
    "archived": false,
    "license": "MIT",
@@ -4552,11 +4553,11 @@
    "description": "MCP server for Open Targets data",
    "notes": "Open Targets MCP for target-disease associations and drug evidence",
    "notes_zh": "Open Targets MCP：靶点-疾病关联与药物证据",
-   "listed_in": 0,
+   "listed_in": 1,
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "O0000-code/awesome-academic-skills",
@@ -4570,12 +4571,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 77,
-   "forks": 15,
-   "open_issues": 5,
+   "stars": 117,
+   "forks": 21,
+   "open_issues": 6,
    "created_at": "2026-05-29",
-   "pushed_at": "2026-11-29",
-   "updated_at": "2026-11-28",
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "CC0-1.0",
    "language": "Python",
@@ -4598,7 +4599,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "openags/paper-search-mcp",
@@ -4614,12 +4615,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 3229,
-   "forks": 313,
-   "open_issues": 25,
+   "stars": 3275,
+   "forks": 316,
+   "open_issues": 28,
    "created_at": "2025-04-06",
    "pushed_at": "2026-10-02",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -4637,7 +4638,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "openai/plugins",
@@ -4654,12 +4655,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 8464,
-   "forks": 1128,
-   "open_issues": 60,
+   "stars": 8594,
+   "forks": 1160,
+   "open_issues": 63,
    "created_at": "2026-03-04",
    "pushed_at": "2026-11-18",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "",
    "language": "JavaScript",
@@ -4672,7 +4673,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Orchestra-Research/AI-Research-SKILLs",
@@ -4689,12 +4690,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 14924,
-   "forks": 1028,
+   "stars": 15074,
+   "forks": 1036,
    "open_issues": 28,
    "created_at": "2025-11-03",
    "pushed_at": "2026-10-11",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "TeX",
@@ -4722,7 +4723,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "PabloPauling/posebusters-mcp-server",
@@ -4769,7 +4770,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "PaperDebugger/paperdebugger",
@@ -4784,12 +4785,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 1556,
+   "stars": 1559,
    "forks": 74,
    "open_issues": 16,
    "created_at": "2025-04-12",
    "pushed_at": "2026-07-03",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "TypeScript",
@@ -4817,7 +4818,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "papersgpt/papersgpt-for-zotero",
@@ -4832,19 +4833,21 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 2723,
-   "forks": 95,
+   "stars": 2731,
+   "forks": 96,
    "open_issues": 77,
    "created_at": "2024-11-22",
-   "pushed_at": "2026-11-28",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-03",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "JavaScript",
    "topics": [
-    "ai",
+    "academic-writing",
+    "ai-agent",
     "chat",
     "chatgpt",
+    "chatpdf",
     "claude",
     "deep-research",
     "deepseek",
@@ -4854,24 +4857,22 @@
     "iphone",
     "kimi",
     "literature-review",
-    "llama",
-    "local-llm",
+    "literature-search",
     "mcp",
-    "mistral",
-    "openrouter",
-    "pdf",
-    "research",
-    "zotero"
+    "mcp-server",
+    "research-assistant",
+    "zotero",
+    "zotero-plugin"
    ],
    "homepage": "https://www.papersgpt.com",
-   "description": "Professional AI research tool for Zotero: chat with PDFs, whole-library search, Literature Radar, AutoPilot. 30+ LLMs or local models; built-in MCP server. Chat with your pocket Zotero on iPhone → https://www.docsagent.app",
+   "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. 30+ LLMs or fully local. MCP server built in.",
    "notes": "Zotero AI/MCP plugin with multi-model paper Q&A",
    "notes_zh": "Zotero AI/MCP 插件，多模型论文问答",
    "listed_in": 0,
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "pascalwhoop/medical-mcps",
@@ -4908,7 +4909,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "PDBeurope/PDBe-MCP-Servers",
@@ -4951,7 +4952,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "PDFMathTranslate/PDFMathTranslate",
@@ -4967,12 +4968,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 38790,
-   "forks": 3475,
-   "open_issues": 171,
+   "stars": 38886,
+   "forks": 3484,
+   "open_issues": 173,
    "created_at": "2024-09-06",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "Python",
@@ -5005,7 +5006,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "punkpeye/awesome-mcp-servers",
@@ -5019,12 +5020,12 @@
    "hosts": [],
    "domain": "general",
    "pinned": false,
-   "stars": 98662,
-   "forks": 21263,
-   "open_issues": 5760,
+   "stars": 98904,
+   "forks": 21930,
+   "open_issues": 6496,
    "created_at": "2024-11-30",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "",
@@ -5040,7 +5041,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "s-choung/Research-Skills",
@@ -5054,12 +5055,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 47,
+   "stars": 50,
    "forks": 2,
    "open_issues": 1,
    "created_at": "2026-04-15",
-   "pushed_at": "2026-11-23",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-02",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "HTML",
@@ -5072,7 +5073,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "scmcphub/scanpy-mcp",
@@ -5104,7 +5105,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "scmcphub/scmcp",
@@ -5142,7 +5143,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "ShZhao27208/Aut_Sci_Write",
@@ -5156,12 +5157,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 295,
+   "stars": 296,
    "forks": 30,
    "open_issues": 2,
    "created_at": "2026-04-06",
    "pushed_at": "2026-08-13",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-02",
    "archived": false,
    "license": "other",
    "language": "Python",
@@ -5185,7 +5186,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "smaniches/alphafold-sovereign-mcp",
@@ -5201,9 +5202,9 @@
    "pinned": false,
    "stars": 4,
    "forks": 2,
-   "open_issues": 10,
+   "open_issues": 11,
    "created_at": "2025-12-25",
-   "pushed_at": "2026-11-30",
+   "pushed_at": "2026-12-06",
    "updated_at": "2026-11-25",
    "archived": false,
    "license": "Apache-2.0",
@@ -5232,7 +5233,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "smaniches/uniprot-mcp",
@@ -5248,9 +5249,9 @@
    "pinned": false,
    "stars": 3,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 2,
    "created_at": "2026-04-19",
-   "pushed_at": "2026-11-23",
+   "pushed_at": "2026-12-02",
    "updated_at": "2026-11-12",
    "archived": false,
    "license": "Apache-2.0",
@@ -5284,7 +5285,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "snap-stanford/Biomni",
@@ -5298,12 +5299,12 @@
    "hosts": [],
    "domain": "bio",
    "pinned": false,
-   "stars": 4117,
-   "forks": 750,
-   "open_issues": 146,
+   "stars": 4129,
+   "forks": 755,
+   "open_issues": 147,
    "created_at": "2025-03-19",
-   "pushed_at": "2026-11-23",
-   "updated_at": "2026-11-29",
+   "pushed_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "Apache-2.0",
    "language": "Python",
@@ -5320,7 +5321,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "SNL-UCSB/paper-writing-skill",
@@ -5374,12 +5375,12 @@
    ],
    "domain": "bio",
    "pinned": false,
-   "stars": 104,
+   "stars": 105,
    "forks": 11,
    "open_issues": 0,
    "created_at": "2026-03-26",
    "pushed_at": "2026-10-11",
-   "updated_at": "2026-11-16",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -5401,7 +5402,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "SyntaxSmith/nature-writing-skill",
@@ -5415,12 +5416,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 198,
+   "stars": 200,
    "forks": 18,
    "open_issues": 0,
    "created_at": "2026-04-27",
    "pushed_at": "2026-04-27",
-   "updated_at": "2026-11-28",
+   "updated_at": "2026-12-04",
    "archived": false,
    "license": "",
    "language": "",
@@ -5433,7 +5434,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "TaewoooPark/scholar-megasearch",
@@ -5448,7 +5449,7 @@
    "domain": "research",
    "pinned": false,
    "stars": 32,
-   "forks": 11,
+   "forks": 12,
    "open_issues": 1,
    "created_at": "2026-05-29",
    "pushed_at": "2026-08-14",
@@ -5482,7 +5483,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "takashiishida/arxiv-latex-mcp",
@@ -5521,7 +5522,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "tamerh/biobtree",
@@ -5540,7 +5541,7 @@
    "forks": 3,
    "open_issues": 2,
    "created_at": "2019-01-14",
-   "pushed_at": "2026-11-12",
+   "pushed_at": "2026-12-01",
    "updated_at": "2026-11-12",
    "archived": false,
    "license": "AGPL-3.0",
@@ -5557,7 +5558,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "TianGzlab/OmicsClaw",
@@ -5597,7 +5598,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "TonybotNi/ZotLink",
@@ -5629,7 +5630,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "u9401066/pubmed-search-mcp",
@@ -5647,7 +5648,7 @@
    "forks": 9,
    "open_issues": 2,
    "created_at": "2025-12-02",
-   "pushed_at": "2026-11-26",
+   "pushed_at": "2026-12-04",
    "updated_at": "2026-11-27",
    "archived": false,
    "license": "Apache-2.0",
@@ -5682,7 +5683,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "variomeanalytics/bioinformatics-agent-skills",
@@ -5715,7 +5716,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "vrtejus/pymol-mcp",
@@ -5749,7 +5750,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -5763,12 +5764,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 20167,
-   "forks": 1604,
-   "open_issues": 76,
+   "stars": 20534,
+   "forks": 1626,
+   "open_issues": 74,
    "created_at": "2026-03-10",
-   "pushed_at": "2026-11-29",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-02",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -5802,7 +5803,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Weizhena/Deep-Research-skills",
@@ -5819,12 +5820,12 @@
    ],
    "domain": "research",
    "pinned": false,
-   "stars": 2631,
-   "forks": 214,
-   "open_issues": 0,
+   "stars": 2671,
+   "forks": 218,
+   "open_issues": 1,
    "created_at": "2025-12-29",
    "pushed_at": "2026-08-23",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -5846,7 +5847,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "WenyuChiou/ai-research-skills",
@@ -5860,12 +5861,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 708,
-   "forks": 50,
+   "stars": 732,
+   "forks": 52,
    "open_issues": 1,
    "created_at": "2026-04-25",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-29",
+   "pushed_at": "2026-12-06",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -5899,7 +5900,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "WenyuChiou/research-hub",
@@ -5913,12 +5914,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 73,
-   "forks": 17,
-   "open_issues": 2,
+   "stars": 75,
+   "forks": 18,
+   "open_issues": 4,
    "created_at": "2026-04-06",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -5946,7 +5947,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "wjlim/nf-core_mcp",
@@ -5978,7 +5979,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "WUBING2023/PaperSpine",
@@ -5992,12 +5993,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": true,
-   "stars": 6458,
+   "stars": 6519,
    "forks": 260,
-   "open_issues": 0,
+   "open_issues": 1,
    "created_at": "2026-05-17",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -6010,7 +6011,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Xevos117/mcp-zotero",
@@ -6026,9 +6027,9 @@
    "pinned": false,
    "stars": 43,
    "forks": 8,
-   "open_issues": 0,
+   "open_issues": 2,
    "created_at": "2026-02-07",
-   "pushed_at": "2026-11-24",
+   "pushed_at": "2026-12-02",
    "updated_at": "2026-11-24",
    "archived": false,
    "license": "other",
@@ -6055,7 +6056,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "yb2460/harness-anything",
@@ -6069,12 +6070,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 3294,
-   "forks": 228,
+   "stars": 3331,
+   "forks": 231,
    "open_issues": 33,
    "created_at": "2026-05-27",
    "pushed_at": "2026-10-09",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -6097,7 +6098,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "yilewang/llm-for-zotero",
@@ -6111,12 +6112,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 3669,
-   "forks": 224,
-   "open_issues": 227,
+   "stars": 3719,
+   "forks": 226,
+   "open_issues": 231,
    "created_at": "2026-01-29",
-   "pushed_at": "2026-11-30",
-   "updated_at": "2026-11-30",
+   "pushed_at": "2026-12-07",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "AGPL-3.0",
    "language": "TypeScript",
@@ -6139,7 +6140,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "ymx10086/ResearchClaw",
@@ -6178,7 +6179,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "Zhangyanbo/vibe-paper-writing",
@@ -6192,12 +6193,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 26,
+   "stars": 27,
    "forks": 1,
    "open_issues": 0,
    "created_at": "2026-02-28",
    "pushed_at": "2026-02-28",
-   "updated_at": "2026-11-05",
+   "updated_at": "2026-12-06",
    "archived": false,
    "license": "MIT",
    "language": "TeX",
@@ -6212,7 +6213,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "zLanqing/codex-claude-academic-skills",
@@ -6226,12 +6227,12 @@
    "hosts": [],
    "domain": "research",
    "pinned": false,
-   "stars": 6385,
-   "forks": 329,
-   "open_issues": 4,
+   "stars": 6557,
+   "forks": 336,
+   "open_issues": 5,
    "created_at": "2026-05-14",
    "pushed_at": "2026-05-14",
-   "updated_at": "2026-11-30",
+   "updated_at": "2026-12-07",
    "archived": false,
    "license": "MIT",
    "language": "Python",
@@ -6244,7 +6245,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "zongmin-yu/semantic-scholar-fastmcp-mcp-server",
@@ -6282,7 +6283,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   {
    "repo": "zongmin-yu/semantic-scholar-skills",
@@ -6322,7 +6323,7 @@
    "status": "ok",
    "missing_since": "",
    "renamed_to": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   }
  ]
 }
