@@ -698,11 +698,17 @@ def check_catalog(seed_rows: list[dict[str, str]], curated: list[dict[str, str]]
                 try:
                     age = (today - dt.date.fromisoformat(since)).days
                 except ValueError:
-                    age = MISSING_GRACE_DAYS + 1
-                if age > MISSING_GRACE_DAYS:
-                    errors.append(f"curated: {row['repo']} missing on GitHub since {since}; remove it or fix the seed")
+                    errors.append(f"curated: {row['repo']} has invalid missing_since: {since!r}")
                 else:
-                    warnings.append(f"curated: {row['repo']} missing on GitHub since {since}")
+                    if age < 0:
+                        errors.append(f"curated: {row['repo']} has future missing_since: {since!r}")
+                    elif age > MISSING_GRACE_DAYS:
+                        # Upstream availability is a maintenance warning, not a reason
+                        # to prevent all other repositories from refreshing. Strict
+                        # validation still fails and the missing status is preserved.
+                        warnings.append(f"curated: {row['repo']} missing on GitHub since {since}; remove it or fix the seed")
+                    else:
+                        warnings.append(f"curated: {row['repo']} missing on GitHub since {since}")
         if row.get("renamed_to"):
             warnings.append(f"curated: {row['repo']} was renamed to {row['renamed_to']}; update the seed")
         if is_untranslated(row):
@@ -799,7 +805,7 @@ def main(argv: list[str] | None = None) -> int:
     mode.add_argument("--summary", action="store_true", help="Print a one-line summary of the last refresh")
     parser.add_argument("--repos", default="", help="With --refresh: comma-separated subset of repos to fetch")
     parser.add_argument("--delay", type=float, default=0.0, help="Delay between GitHub API calls during --refresh")
-    parser.add_argument("--strict", action="store_true", help="Treat warnings as errors during --check")
+    parser.add_argument("--strict", action="store_true", help="Treat warnings as errors during refresh, render, or check")
     args = parser.parse_args(argv)
 
     if args.summary:

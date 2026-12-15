@@ -227,7 +227,7 @@ class RenderTests(unittest.TestCase):
 
 
 class CheckTests(unittest.TestCase):
-    """End-to-end check on a temporary copy of the repository data."""
+    """End-to-end check with deterministic metadata and the real catalog schema."""
 
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -256,6 +256,19 @@ class CheckTests(unittest.TestCase):
         for patch in self.patches:
             patch.start()
 
+        # The live catalog may contain missing or renamed repositories. Use
+        # known-good synthetic metadata so positive-path tests do not depend on
+        # upstream availability or on the date the suite happens to run.
+        cfg = uc.load_config()
+        fixtures = [seed(repo, pinned="yes") for repo in cfg["pinned_repos"]]
+        fixtures.append(seed("fixture/repo"))
+        rows = [uc.row_from_meta(row, meta(row["repo"]), "2026-10-13") for row in fixtures]
+        uc.write_tsv(uc.SEED_PATH, uc.SEED_FIELDS, uc.sort_by_repo(fixtures))
+        uc.write_tsv(uc.CURATED_PATH, uc.CURATED_FIELDS, uc.sort_by_repo(rows))
+        uc.write_tsv(uc.HISTORY_PATH, uc.HISTORY_FIELDS, [])
+        uc.LAST_REFRESH_PATH.write_text(json.dumps({"date": "2026-10-13"}), encoding="utf-8")
+        uc.AWESOME_REFS_PATH.unlink(missing_ok=True)
+
     def tearDown(self):
         for patch in self.patches:
             patch.stop()
@@ -281,6 +294,51 @@ class CheckTests(unittest.TestCase):
         payload = json.loads((self.tmp / "catalog.json").read_text(encoding="utf-8"))
         self.assertEqual(payload["schema_version"], 2)
         self.assertTrue(payload["repos"])
+
+    def test_missing_cached_repo_does_not_block_refresh_or_render(self):
+        def fetcher(repo, token):
+            if repo == "fixture/repo":
+                raise http_error(404)
+            return meta(repo)
+
+        with mock.patch.object(uc, "today_utc", return_value="2026-11-01"), mock.patch.object(
+            uc, "fetch_repo", side_effect=fetcher
+        ):
+            # refresh_from_github has a default fetcher bound at definition
+            # time; inject the fake explicitly to guarantee an offline test.
+            original = uc.refresh_from_github
+            with mock.patch.object(uc, "refresh_from_github", side_effect=lambda *a, **kw: original(*a, **kw, fetcher=fetcher)):
+                code, _, err = self.run_main("--refresh")
+            self.assertEqual(code, 0, err)
+            rows = uc.read_tsv(uc.CURATED_PATH)
+            missing = next(row for row in rows if row["repo"] == "fixture/repo")
+            self.assertEqual(missing["status"], "missing")
+            self.assertEqual(missing["missing_since"], "2026-11-01")
+
+        with mock.patch.object(uc, "today_utc", return_value="2026-11-15"):
+            code, _, err = self.run_main("--from-curated")
+            self.assertEqual(code, 0, err)
+            self.assertIn("remove it or fix the seed", err)
+            code, _, err = self.run_main("--check")
+            self.assertEqual(code, 0, err)
+            self.assertIn("WARNING: curated: fixture/repo missing on GitHub", err)
+            code, _, err = self.run_main("--check", "--strict")
+            self.assertEqual(code, 1)
+            self.assertIn("remove it or fix the seed", err)
+
+    def test_invalid_missing_metadata_remains_an_error(self):
+        rows = uc.read_tsv(uc.CURATED_PATH)
+        row = next(row for row in rows if row["repo"] == "fixture/repo")
+        row.update(status="missing", missing_since="invalid")
+        uc.write_tsv(uc.CURATED_PATH, uc.CURATED_FIELDS, rows)
+        code, _, err = self.run_main("--from-curated")
+        self.assertEqual(code, 1)
+        self.assertIn("invalid missing_since", err)
+        row.update(missing_since="2026-10-13", fetched_at="")
+        uc.write_tsv(uc.CURATED_PATH, uc.CURATED_FIELDS, rows)
+        code, _, err = self.run_main("--from-curated")
+        self.assertEqual(code, 1)
+        self.assertIn("has never been fetched", err)
 
     def test_stale_output_fails_check(self):
         self.run_main("--from-curated")
