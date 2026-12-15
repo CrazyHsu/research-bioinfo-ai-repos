@@ -1,6 +1,6 @@
 # Refresh report
 
-- Refreshed at: 2026-12-07T13:44:43Z
+- Refreshed at: 2026-12-15T03:11:59Z
 - Fetched: 153, cached: 0, missing: 2
 - Renamed: fcakyon/phd-skills -> fcakyon/labrat
 - Archived: gyger/mcp-pyzotero, GPTomics/bioSkills
